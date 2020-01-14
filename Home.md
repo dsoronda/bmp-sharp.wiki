@@ -70,6 +70,6 @@ System.IO.File.WriteAllBytes( $"{nameof( redblueGradient )}.bmp" , redblueGradie
 
 ![Result image - RGBA32_RedBlueGradinetWithAlpha](RGBA32_RedBlueGradinetWithAlpha.png)
 
-**Please note** that many image viewer **doesn't display alpha channel at all**. Paint, Paint.NET, IrfanView, Visual Studio Code fails to display alpha channel properly (some fails even with RGBA PNG files, like that one above) !!!
+**Please note** that many image viewer applications **doesn't display alpha channel at all**. Paint, Paint.NET, IrfanView, Visual Studio Code fails to display alpha channel properly (some fails even with RGBA PNG files, like that one above) !!!
 
 [**XnView**](https://www.xnview.com/en/xnviewmp) display it properly.
